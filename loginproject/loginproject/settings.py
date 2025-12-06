@@ -12,26 +12,10 @@ https://docs.djangoproject.com/en/5.1/ref/settings/
 import os
 
 from pathlib import Path
-
-# Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
-
-
-# Quick-start development settings - unsuitable for production
-# See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
-
-# SECURITY WARNING: keep the secret key used in production secret!
 SECRET_KEY = 'django-insecure-j(_ndr0ogwxhh-n*!0be4bmp#c@&&3@!lz+3@e)0l#m=2@(x7e'
-
-# SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
-
-ALLOWED_HOSTS = ['accounts.onrender.com', 'localhost']
-
-
-
-# Application definition
-
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -74,9 +58,6 @@ TEMPLATES = [
 WSGI_APPLICATION = 'loginproject.wsgi.application'
 
 
-# Database
-# https://docs.djangoproject.com/en/5.1/ref/settings/#databases
-
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
@@ -84,9 +65,6 @@ DATABASES = {
     }
 }
 
-
-# Password validation
-# https://docs.djangoproject.com/en/5.1/ref/settings/#auth-password-validators
 
 AUTH_PASSWORD_VALIDATORS = [
     {
@@ -119,7 +97,14 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.1/howto/static-files/
 
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
+
+# This is for development: your CSS, JS, images, etc.
+STATICFILES_DIRS = [os.path.join(BASE_DIR, 'staticfiles')]  # you can rename this if you want
+
+# This is for production: where all static files will be collected
+STATIC_ROOT = os.path.join(BASE_DIR, 'static')
+
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/5.1/ref/settings/#default-auto-field
@@ -129,7 +114,7 @@ EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 587
 EMAIL_USE_TLS = True
-EMAIL_HOST_USER = 'vishal.23bai11322@vitbhopal.ac.in'           # ✅ Your Gmail
-EMAIL_HOST_PASSWORD = 'yaga meeh jzrg iruk'    # ✅ Your App Password (not normal password)
-STATIC_ROOT = os.path.join(BASE_DIR, 'static')
+EMAIL_HOST_USER = 'vishal.23bai11322@vitbhopal.ac.in'         
+EMAIL_HOST_PASSWORD = 'yaga meeh jzrg iruk'   
+
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'

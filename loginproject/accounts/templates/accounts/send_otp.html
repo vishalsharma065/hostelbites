@@ -1,6 +1,35 @@
-<form method="POST">
-    {% csrf_token %}
-    <label>Email:</label>
-    <input type="email" name="email" placeholder="yourid@vitbhopal.ac.in" required />
-    <button type="submit">Send OTP</button>
-</form>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Send OTP</title>
+</head>
+<body style="margin: 0; padding: 0; min-height: 100vh; background: linear-gradient(135deg, #ffe0b2, #fb8c00); display: flex; justify-content: center; align-items: center; font-family: 'Segoe UI', sans-serif;">
+
+    <div style="max-width: 400px; width: 90%; padding: 30px; background: white; border-radius: 12px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);">
+        <h1 style="text-align: center; color: #fb8c00; margin-bottom: 10px;">HostelBites</h1>
+        <h2 style="color: #fb8c00; text-align: center; margin-bottom: 25px;">Send OTP to your Email</h2>
+        
+        <form method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+            {% csrf_token %}
+            
+            <label for="email" style="font-weight: 500; color: #444;">Email:</label>
+            <input 
+                type="email" 
+                name="email" 
+                placeholder="yourid@vitbhopal.ac.in" 
+                required 
+                style="padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 5px;"
+            >
+            
+            <button 
+                type="submit" 
+                style="padding: 10px; font-size: 16px; background-color: #fb8c00; color: white; border: none; border-radius: 5px; cursor: pointer;"
+            >
+                Send OTP
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>

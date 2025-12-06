@@ -1,4 +1,5 @@
 
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -446,12 +447,13 @@
     <!-- Navigation bar -->
     <nav id="sideNav">
         <div class="logo-container">
-            <img src="Pictures/logo.jpg" alt="Website Logo" class="logo">
+            <img src="{% static 'images/logo.jpg' %}" alt="Website Logo" class="logo">
         </div>
         <ul>
             <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
             <li><a href="menu.html" class="active"><i class="fas fa-utensils"></i> Menu</a></li>
             <li><a href="contact.html"><i class="fas fa-phone"></i> Contact</a></li>
+            <li><a href="available_orders.html"><i class="fas fa-bus"></i> delivery</a></li>
             <li><a href="cart_index.html"><i class="fas fa-shopping-cart"></i> Cart <span id="nav-cart-count">(0)</span></a></li>
             <li><a href="#"><i class="fas fa-user"></i> Account</a></li>
         </ul>
@@ -480,8 +482,10 @@
 <div class="menu-items">
     <!-- Original Items 1-20 -->
     <!-- Item 1 -->
+    <!-- Original Items 1-20 -->
+    <!-- Item 1 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Double Cheese Burger">
+        <img src="{% static 'images/doble cheese burger veg.jpeg' %}" alt="My Image" alt="Double Cheese Burger">
         <div class="menu-content">
             <span class="category">Burgers</span>
             <h3>Double Cheese Burger</h3>
@@ -495,7 +499,7 @@
 
     <!-- Item 2 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Chicken Tikka Pizza">
+        <img src="{% static 'images/Chicken Tikka Pizza.jpg' %}"  alt="Chicken Tikka Pizza">
         <div class="menu-content">
             <span class="category">Pizza</span>
             <h3>Chicken Tikka Pizza</h3>
@@ -509,7 +513,7 @@
 
     <!-- Item 3 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Paneer Butter Masala">
+        <img src="{% static 'images/Butter Paneer Masala.jpg' %}"  alt="Paneer Butter Masala">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Paneer Butter Masala</h3>
@@ -523,7 +527,7 @@
 
     <!-- Item 4 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Schezwan Noodles">
+        <img src="{% static 'images/Schezwan Noodles.jpg' %}"  alt="Schezwan Noodles">
         <div class="menu-content">
             <span class="category">Chinese</span>
             <h3>Schezwan Noodles</h3>
@@ -537,9 +541,10 @@
 
     <!-- Item 5 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Chocolate Brownie">
+        <img src="{% static 'images/Chocolate Brownie.jpg' %}"  alt="Chocolate Brownie">
         <div class="menu-content">
             <span class="category">Desserts</span>
+            <span class="category">Mayuri</span>
             <h3>Chocolate Brownie</h3>
             <p>Warm chocolate brownie served with vanilla ice cream and chocolate sauce</p>
             <div class="menu-item-footer">
@@ -551,9 +556,10 @@
 
     <!-- Item 6 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Mango Shake">
+        <img src="{% static 'images/Mango Shake.jpg' %}"  alt="Mango Shake">
         <div class="menu-content">
             <span class="category">Beverages</span>
+            <span class="category">UnderBelly</span>
             <h3>Mango Shake</h3>
             <p>Fresh mango blended with milk, sugar, and ice cream</p>
             <div class="menu-item-footer">
@@ -565,9 +571,10 @@
 
     <!-- Item 7 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Veg Biryani">
+        <img src="{% static 'images/Chicken Biryani.jpg' %}"  alt="Veg Biryani">
         <div class="menu-content">
             <span class="category">Indian</span>
+            <span class="category">AB</span>
             <h3>Veg Biryani</h3>
             <p>Aromatic basmati rice cooked with mixed vegetables and special spices</p>
             <div class="menu-item-footer">
@@ -579,9 +586,10 @@
 
     <!-- Item 8 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Chicken Manchurian">
+        <img src="{% static 'images/Chicken Manchurian.jpg' %}"  alt="Chicken Manchurian">
         <div class="menu-content">
             <span class="category">Chinese</span>
+            <span class="category">Mayuri</span>
             <h3>Chicken Manchurian</h3>
             <p>Crispy chicken balls tossed in a tangy manchurian sauce</p>
             <div class="menu-item-footer">
@@ -593,9 +601,10 @@
 
     <!-- Item 9 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Veg Grilled Sandwich">
+        <img src="{% static 'images/Veg Grilled Sandwich.jpg' %}"  alt="Veg Grilled Sandwich">
         <div class="menu-content">
             <span class="category">Burgers</span>
+            <span class="category">UnderBelly</span>
             <h3>Veg Grilled Sandwich</h3>
             <p>Grilled sandwich with cheese and mixed vegetables with mint chutney</p>
             <div class="menu-item-footer">
@@ -607,9 +616,10 @@
 
     <!-- Item 10 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Pepperoni Pizza">
+        <img src="{% static 'images/Pepperoni Pizza.jpg' %}"  alt="Pepperoni Pizza">
         <div class="menu-content">
             <span class="category">Pizza</span>
+            <span class="category">UnderBelly</span>
             <h3>Pepperoni Pizza</h3>
             <p>Classic pizza topped with spicy pepperoni slices and mozzarella cheese</p>
             <div class="menu-item-footer">
@@ -621,9 +631,10 @@
 
     <!-- Item 11 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Butter Chicken">
+        <img src="{% static 'images/Butter Chicken.jpg' %}"  alt="Butter Chicken">
         <div class="menu-content">
             <span class="category">Indian</span>
+            <span class="category">Mayuri</span>
             <h3>Butter Chicken</h3>
             <p>Tender chicken pieces in a rich, creamy tomato gravy</p>
             <div class="menu-item-footer">
@@ -635,7 +646,7 @@
 
     <!-- Item 12 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Hakka Noodles">
+        <img src="{% static 'images/Hakka Noodles.jpg' %}"  alt="Hakka Noodles">
         <div class="menu-content">
             <span class="category">Chinese</span>
             <h3>Hakka Noodles</h3>
@@ -649,7 +660,7 @@
 
     <!-- Item 13 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Gulab Jamun">
+        <img src="{% static 'images/Gulab Jamun.jpg' %}"  alt="Gulab Jamun">
         <div class="menu-content">
             <span class="category">Desserts</span>
             <h3>Gulab Jamun</h3>
@@ -663,7 +674,7 @@
 
     <!-- Item 14 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Cold Coffee">
+        <img src="{% static 'images/Cold Coffee.jpg' %}"  alt="Cold Coffee">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Cold Coffee</h3>
@@ -677,7 +688,7 @@
 
     <!-- Item 15 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Vegan Burger">
+        <img src="{% static 'images/Vegan Burger.jpg' %}"  alt="Vegan Burger">
         <div class="menu-content">
             <span class="category">Burgers</span>
             <h3>Vegan Burger</h3>
@@ -691,7 +702,7 @@
 
     <!-- Item 16 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="BBQ Chicken Pizza">
+        <img src="{% static 'images/BBQ Chicken Pizza.jpg' %}"  alt="BBQ Chicken Pizza">
         <div class="menu-content">
             <span class="category">Pizza</span>
             <h3>BBQ Chicken Pizza</h3>
@@ -705,7 +716,7 @@
 
     <!-- Item 17 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Dal Makhani">
+        <img src="{% static 'images/Dal Makhani.jpg' %}"  alt="Dal Makhani">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Dal Makhani</h3>
@@ -719,7 +730,7 @@
 
     <!-- Item 18 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Fried Rice">
+        <img src="{% static 'images/Fried Rice.jpg' %}"  alt="Fried Rice">
         <div class="menu-content">
             <span class="category">Chinese</span>
             <h3>Veg Fried Rice</h3>
@@ -733,7 +744,7 @@
 
     <!-- Item 19 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Ice Cream Sundae">
+        <img src="{% static 'images/Ice Cream Sundae.jpg' %}"  alt="Ice Cream Sundae">
         <div class="menu-content">
             <span class="category">Desserts</span>
             <h3>Ice Cream Sundae</h3>
@@ -747,7 +758,7 @@
 
     <!-- Item 20 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Fresh Lime Soda">
+        <img src="{% static 'images/Fresh Lime Soda.jpg' %}"  alt="Fresh Lime Soda">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Fresh Lime Soda</h3>
@@ -762,7 +773,7 @@
     <!-- Additional Indian Items -->
     <!-- Item 21 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Chole Bhature">
+        <img src="{% static 'images/Chole Bhature.jpg' %}"  alt="Chole Bhature">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Chole Bhature</h3>
@@ -776,7 +787,7 @@
     
     <!-- Item 22 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Masala Dosa">
+        <img src="{% static 'images/Masala Dosa.jpg' %}"  alt="Masala Dosa">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Masala Dosa</h3>
@@ -790,7 +801,7 @@
     
     <!-- Item 23 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Pav Bhaji">
+        <img src="{% static 'images/Pav Bhaji.jpg' %}"  alt="Pav Bhaji">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Pav Bhaji</h3>
@@ -804,7 +815,7 @@
     
     <!-- Item 24 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Aloo Paratha">
+        <img src="{% static 'images/Aloo Paratha.jpg' %}"  alt="Aloo Paratha">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Aloo Paratha</h3>
@@ -818,7 +829,7 @@
     
     <!-- Item 25 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Malai Kofta">
+        <img src="{% static 'images/Malai Kofta.jpg' %}"  alt="Malai Kofta">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Malai Kofta</h3>
@@ -832,7 +843,7 @@
     
     <!-- Item 26 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Chicken Biryani">
+        <img src="{% static 'images/Chicken Biryani.jpg' %}"  alt="Chicken Biryani">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Chicken Biryani</h3>
@@ -846,7 +857,7 @@
     
     <!-- Item 27 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Hyderabadi Biryani">
+        <img src="{% static 'images/Hyderabadi Biryani.jpg' %}"  alt="Hyderabadi Biryani">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Hyderabadi Biryani</h3>
@@ -860,7 +871,7 @@
     
     <!-- Item 28 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Rajma Chawal">
+        <img src="{% static 'images/Rajma Chawal.jpg' %}"  alt="Rajma Chawal">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Rajma Chawal</h3>
@@ -874,7 +885,7 @@
     
     <!-- Item 29 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Samosa">
+        <img src="{% static 'images/Samosa.jpg' %}"  alt="Samosa">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Samosa (2 pcs)</h3>
@@ -888,7 +899,7 @@
     
     <!-- Item 30 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Paneer Tikka">
+        <img src="{% static 'images/Paneer Tikka.jpg' %}"  alt="Paneer Tikka">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Paneer Tikka</h3>
@@ -903,7 +914,7 @@
     <!-- Additional Shakes -->
     <!-- Item 31 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Strawberry Shake">
+        <img src="{% static 'images/Strawberry Shake.jpg' %}"  alt="Strawberry Shake">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Strawberry Shake</h3>
@@ -917,7 +928,7 @@
     
     <!-- Item 32 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Chocolate Shake">
+        <img src="{% static 'images/Chocolate Shake.jpg' %}"  alt="Chocolate Shake">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Chocolate Shake</h3>
@@ -931,7 +942,7 @@
     
     <!-- Item 33 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Oreo Shake">
+        <img src="{% static 'images/Oreo Shake.jpg' %}"  alt="Oreo Shake">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Oreo Shake</h3>
@@ -945,7 +956,7 @@
     
     <!-- Item 34 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Butterscotch Shake">
+        <img src="{% static 'images/Butterscotch Shake.jpg' %}"  alt="Butterscotch Shake">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Butterscotch Shake</h3>
@@ -959,7 +970,7 @@
     
     <!-- Item 35 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Rose Falooda">
+        <img src="{% static 'images/Rose Falooda.jpg' %}"  alt="Rose Falooda">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Rose Falooda</h3>
@@ -973,7 +984,7 @@
     
     <!-- Item 36 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Sitaphal Shake">
+        <img src="{% static 'images/Sitaphal Shake.jpg' %}"  alt="Sitaphal Shake">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Sitaphal (Custard Apple) Shake</h3>
@@ -987,7 +998,7 @@
     
     <!-- Item 37 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Banana Shake">
+        <img src="{% static 'images/Banana Shake.jpg' %}"  alt="Banana Shake">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Banana Shake</h3>
@@ -1001,7 +1012,7 @@
     
     <!-- Item 38 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Dry Fruit Shake">
+        <img src="{% static 'images/Dry Fruit Shake.jpg' %}"  alt="Dry Fruit Shake">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Dry Fruit Shake</h3>
@@ -1016,7 +1027,7 @@
     <!-- More Indian Special Items -->
     <!-- Item 39 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Rogan Josh">
+        <img src="{% static 'images/Rogan Josh.jpg' %}"  alt="Rogan Josh">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Rogan Josh</h3>
@@ -1030,7 +1041,7 @@
     
     <!-- Item 40 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Idli Sambar">
+        <img src="{% static 'images/Idli Sambhar.jpg' %}"  alt="Idli Sambar">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Idli Sambar</h3>
@@ -1044,7 +1055,7 @@
     
     <!-- Item 41 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Medu Vada">
+        <img src="{% static 'images/Medu Vada.jpg' %}"  alt="Medu Vada">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Medu Vada</h3>
@@ -1058,7 +1069,7 @@
     
     <!-- Item 42 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Tandoori Chicken">
+        <img src="{% static 'images/Tandoori Chicken.jpg' %}"  alt="Tandoori Chicken">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Tandoori Chicken</h3>
@@ -1072,7 +1083,7 @@
     
     <!-- Item 43 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Chicken Tikka">
+        <img src="{% static 'images/Chicken Tikka.jpg' %}"  alt="Chicken Tikka">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Chicken Tikka</h3>
@@ -1086,7 +1097,7 @@
     
     <!-- Item 44 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Shahi Paneer">
+        <img src="{% static 'images/Shahi Paneer.jpg' %}"  alt="Shahi Paneer">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Shahi Paneer</h3>
@@ -1101,7 +1112,7 @@
     <!-- Street Food -->
     <!-- Item 45 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Pani Puri">
+        <img src="{% static 'images/pani puri.jpeg' %}" alt="Pani Puri">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Pani Puri (6 pcs)</h3>
@@ -1115,7 +1126,7 @@
     
     <!-- Item 46 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Bhel Puri">
+        <img src="{% static 'images/Bhel Puri.jpg' %}"  alt="Bhel Puri">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Bhel Puri</h3>
@@ -1129,7 +1140,7 @@
     
     <!-- Item 47 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Vada Pav">
+        <img src="{% static 'images/Vada Pav.jpg' %}"  alt="Vada Pav">
         <div class="menu-content">
             <span class="category">Indian</span>
             <h3>Vada Pav</h3>
@@ -1143,7 +1154,7 @@
     
     <!-- Item 48 -->
     <div class="menu-item">
-        <img src="/api/placeholder/280/200" alt="Fresh Lime Soda">
+        <img src="{% static 'images/Fresh Lime Soda.jpg' %}"  alt="Fresh Lime Soda">
         <div class="menu-content">
             <span class="category">Beverages</span>
             <h3>Fresh Lime Soda</h3>
@@ -1157,7 +1168,7 @@
     
         <!-- Item 49 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Spicy Chicken Burger">
+            <img src="{% static 'images/Spicy Chicken Burger.jpg' %}"  alt="Spicy Chicken Burger">
             <div class="menu-content">
                 <span class="category">Burgers</span>
                 <h3>Spicy Chicken Burger</h3>
@@ -1171,11 +1182,11 @@
     
         <!-- Item 50 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Mushroom Swiss Burger">
+            <img src="{% static 'images/Mushroom Swiss Burger.jpg' %}"  alt="Mushroom Swiss Burger">
             <div class="menu-content">
                 <span class="category">Burgers</span>
                 <h3>Mushroom Swiss Burger</h3>
-                <p>Juicy beef patty with sautéed mushrooms and Swiss cheese</p>
+                <p>Juicy chicken patty with sautéed mushrooms and Swiss cheese</p>
                 <div class="menu-item-footer">
                     <span class="price">Rs199.99</span>
                     <button class="add-to-cart"><i class="fas fa-plus"></i></button>
@@ -1185,7 +1196,7 @@
     
         <!-- Item 51 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Margherita Pizza">
+            <img src="{% static 'images/Margherita Pizza.jpg' %}"  alt="Margherita Pizza">
             <div class="menu-content">
                 <span class="category">Pizza</span>
                 <h3>Margherita Pizza</h3>
@@ -1199,7 +1210,7 @@
     
         <!-- Item 52 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Veggie Supreme Pizza">
+            <img src="{% static 'images/Veggie Supreme Pizza.jpg' %}"  alt="Veggie Supreme Pizza">
             <div class="menu-content">
                 <span class="category">Pizza</span>
                 <h3>Veggie Supreme Pizza</h3>
@@ -1213,7 +1224,7 @@
     
         <!-- Item 53 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Kadhai Paneer">
+            <img src="{% static 'images/Malai Kofta.jpg' %}"  alt="Kadhai Paneer">
             <div class="menu-content">
                 <span class="category">Indian</span>
                 <h3>Kadhai Paneer</h3>
@@ -1227,7 +1238,7 @@
     
         <!-- Item 54 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Fish Curry">
+            <img src="{% static 'images/Fish Curry.jpg' %}"  alt="Fish Curry">
             <div class="menu-content">
                 <span class="category">Indian</span>
                 <h3>Fish Curry</h3>
@@ -1241,7 +1252,7 @@
     
         <!-- Item 55 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Dahi Puri">
+            <img src="{% static 'images/Dahi Puri.jpg' %}"  alt="Dahi Puri">
             <div class="menu-content">
                 <span class="category">Indian</span>
                 <h3>Dahi Puri (6 pcs)</h3>
@@ -1255,11 +1266,11 @@
     
         <!-- Item 56 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="BBQ Pulled Pork Sandwich">
+            <img src="{% static 'images/BBQ Pulled Veg Burger.jpg' %}"  alt="BBQ Pulled Veg Sandwich">
             <div class="menu-content">
                 <span class="category">Burgers</span>
                 <h3>BBQ Pulled Pork Sandwich</h3>
-                <p>Slow-cooked pork in smoky BBQ sauce, coleslaw, and pickles</p>
+                <p>Slow-cooked veggies in smoky BBQ sauce, coleslaw, and pickles</p>
                 <div class="menu-item-footer">
                     <span class="price">Rs219.99</span>
                     <button class="add-to-cart"><i class="fas fa-plus"></i></button>
@@ -1269,7 +1280,7 @@
     
         <!-- Item 57 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Tandoori Paneer Pizza">
+            <img src="{% static 'images/Tandoori Paneer Pizza .jpg' %}"  alt="Tandoori Paneer Pizza">
             <div class="menu-content">
                 <span class="category">Pizza</span>
                 <h3>Tandoori Paneer Pizza</h3>
@@ -1283,7 +1294,7 @@
     
         <!-- Item 58 -->
         <div class="menu-item">
-            <img src="/api/placeholder/280/200" alt="Mutton Rogan Josh">
+            <img src="{% static 'images/Rogan Josh.jpg' %}"  alt="Mutton Rogan Josh">
             <div class="menu-content">
                 <span class="category">Indian</span>
                 <h3>Mutton Rogan Josh</h3>
@@ -1297,7 +1308,6 @@
             
         </div>
     </div>
-
     <!-- Footer -->
     <footer>
         <div class="footer-content">
@@ -1338,309 +1348,398 @@
         <i class="fas fa-check-circle"></i>
         <span id="toast-message">Item added to cart!</span>
     </div>
-    <script src="script.js"></script>
-<script>// Mobile menu toggle functionality
-    const menuToggle = document.getElementById('menuToggle');
-    const sideNav = document.getElementById('sideNav');
-    
-    menuToggle.addEventListener('click', () => {
-        sideNav.classList.toggle('active');
-    });
-    
-    // Close menu when clicking outside on mobile
-    document.addEventListener('click', (e) => {
-        if (window.innerWidth <= 992) {
-            if (!sideNav.contains(e.target) && e.target !== menuToggle) {
-                sideNav.classList.remove('active');
-            }
+    <script>// Mobile menu toggle functionality
+        const menuToggle = document.getElementById('menuToggle');
+        const sideNav = document.getElementById('sideNav');
+        
+        if (menuToggle && sideNav) {
+            menuToggle.addEventListener('click', () => {
+                sideNav.classList.toggle('active');
+            });
+        
+            // Close menu when clicking outside on mobile
+            document.addEventListener('click', (e) => {
+                if (window.innerWidth <= 992) {
+                    if (!sideNav.contains(e.target) && e.target !== menuToggle) {
+                        sideNav.classList.remove('active');
+                    }
+                }
+            });
         }
-    });
-    
-    // Main functionality for cart and categories
-    document.addEventListener('DOMContentLoaded', function() {
-        // Get all add to cart buttons
-        const addToCartButtons = document.querySelectorAll('.add-to-cart');
         
-        console.log("Found", addToCartButtons.length, "add-to-cart buttons"); // Debug logging
+        // Main functionality for cart and categories
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get all add to cart buttons
+            const addToCartButtons = document.querySelectorAll('.add-to-cart');
+            
+            // Add click event listeners to all buttons
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Get the parent item div (works for both featured-item and menu-item)
+                    const itemElement = this.closest('.featured-item') || this.closest('.menu-item');
+                    
+                    // Extract item details
+                    const name = itemElement.querySelector('h3').innerText;
+                    const description = itemElement.querySelector('p') ? itemElement.querySelector('p').innerText : '';
+                    
+                    // Handle different price formats
+                    const priceElement = itemElement.querySelector('.price span') || itemElement.querySelector('.price');
+                    const priceText = priceElement.innerText;
+                    const price = parseFloat(priceText.replace('Rs', '').trim());
+                    
+                    const image = itemElement.querySelector('img').src;
+                    
+                    // Get category if it exists
+                    const categoryElement = itemElement.querySelector('.category');
+                    const category = categoryElement ? categoryElement.innerText : null;
+                    
+                    // Get existing cart items from localStorage
+                    const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+                    
+                    // Check if item already exists in cart
+                    const existingItemIndex = cartItems.findIndex(item => item.name === name);
+                    
+                    if (existingItemIndex !== -1) {
+                        // If item exists, increase quantity
+                        cartItems[existingItemIndex].quantity += 1;
+                    } else {
+                        // If item doesn't exist, add new item
+                        const newItem = {
+                            name: name,
+                            description: description,
+                            price: price,
+                            image: image,
+                            quantity: 1
+                        };
+                        
+                        // Add category if it exists
+                        if (category) {
+                            newItem.category = category;
+                        }
+                        
+                        cartItems.push(newItem);
+                    }
+                    
+                    // Save updated cart to localStorage
+                    localStorage.setItem('cartItems', JSON.stringify(cartItems));
+                    
+                    // Show toast notification
+                    showToast('Item added to cart!');
+                    
+                    // Update cart count in navbar and cart display if on cart page
+                    updateNavCartCount();
+                    if (document.getElementById('cart-items')) {
+                        updateCartDisplay();
+                    }
+                });
+            });
+            
+            // Initialize cart count on page load
+            updateNavCartCount();
+            
+            // Initialize cart display if on cart page
+            if (document.getElementById('cart-items')) {
+                updateCartDisplay();
+            }
         
-        // Add click event listeners to all buttons
-        addToCartButtons.forEach(button => {
-            button.addEventListener('click', function() {
-                console.log("Add to cart button clicked"); // Debug logging
-                
-                // Get the parent item div (works for both featured-item and menu-item)
-                const itemElement = this.closest('.featured-item') || this.closest('.menu-item');
-                
-                // Extract item details
-                const name = itemElement.querySelector('h3').innerText;
-                const description = itemElement.querySelector('p').innerText;
-                
-                // Handle different price formats
-                const priceElement = itemElement.querySelector('.price span') || itemElement.querySelector('.price');
-                const priceText = priceElement.innerText;
-                const price = parseFloat(priceText.replace('Rs', '').trim());
-                
-                const image = itemElement.querySelector('img').src;
-                
-                // Get category if it exists
-                const categoryElement = itemElement.querySelector('.category');
-                const category = categoryElement ? categoryElement.innerText : null;
-                
-                // Get existing cart items from localStorage
-                const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
-                
-                // Check if item already exists in cart
-                const existingItemIndex = cartItems.findIndex(item => item.name === name);
-                
-                if (existingItemIndex !== -1) {
-                    // If item exists, increase quantity
-                    cartItems[existingItemIndex].quantity += 1;
-                } else {
-                    // If item doesn't exist, add new item
-                    const newItem = {
-                        name: name,
-                        description: description,
-                        price: price,
-                        image: image,
+            // Initialize checkout page if on checkout page
+            if (document.querySelector('.order-summary')) {
+                initializeCheckoutPage();
+            }
+        
+            // Category filter functionality
+            const categoryFilters = document.querySelectorAll('.category-filter');
+            categoryFilters.forEach(filter => {
+                filter.addEventListener('click', function() {
+                    // Remove active class from all filters
+                    categoryFilters.forEach(f => f.classList.remove('active'));
+                    // Add active class to clicked filter
+                    this.classList.add('active');
+                    
+                    const category = this.textContent;
+                    filterMenuItems(category);
+                });
+            });
+        });
+        
+        // Function to initialize checkout page
+        // Function to initialize checkout page
+        function initializeCheckoutPage() {
+            // Try to get cart items from localStorage
+            let cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+            
+            // If no items in localStorage, use sample data for testing
+            if (cartItems.length === 0) {
+                cartItems = [
+                    {
+                        name: "Classic Burger",
+                        price: 188.99,
                         quantity: 1
-                    };
-                    
-                    // Add category if it exists
-                    if (category) {
-                        newItem.category = category;
+                    },
+                    {
+                        name: "Margherita Pizza",
+                        price: 112.99,
+                        quantity: 2
                     }
-                    
-                    cartItems.push(newItem);
-                }
-                
-                // Save updated cart to localStorage
-                localStorage.setItem('cartItems', JSON.stringify(cartItems));
-                
-                // Show toast notification
-                showToast('Item added to cart!');
-                
-                // Update cart count in navbar and cart display if on cart page
-                updateNavCartCount();
-                if (document.getElementById('cart-items')) {
-                    updateCartDisplay();
-                }
-            });
-        });
-        
-        // Initialize cart count on page load
-        updateNavCartCount();
-        
-        // Initialize cart display if on cart page
-        if (document.getElementById('cart-items')) {
-            updateCartDisplay();
-        }
-    
-        // Category filter functionality
-        const categoryFilters = document.querySelectorAll('.category-filter');
-        categoryFilters.forEach(filter => {
-            filter.addEventListener('click', function() {
-                // Remove active class from all filters
-                categoryFilters.forEach(f => f.classList.remove('active'));
-                // Add active class to clicked filter
-                this.classList.add('active');
-                
-                const category = this.textContent;
-                filterMenuItems(category);
-            });
-        });
-    });
-    
-    // Function to filter menu items by category
-    function filterMenuItems(category) {
-        const menuItems = document.querySelectorAll('.menu-item');
-        
-        menuItems.forEach(item => {
-            const itemCategory = item.querySelector('.category').innerText;
-            
-            if (category === 'All' || itemCategory === category) {
-                item.style.display = 'block';
-            } else {
-                item.style.display = 'none';
+                ];
             }
-        });
-    }
-    
-    // Function to show toast notification
-    function showToast(message) {
-        console.log("Showing toast:", message); // Debug logging
-        
-        // Create toast if it doesn't exist
-        let toast = document.getElementById('toast');
-        
-        if (!toast) {
-            console.log("Creating new toast element"); // Debug logging
             
-            toast = document.createElement('div');
-            toast.id = 'toast';
-            toast.className = 'toast';
-            
-            const icon = document.createElement('i');
-            icon.className = 'fas fa-check-circle';
-            toast.appendChild(icon);
-            
-            const span = document.createElement('span');
-            span.id = 'toast-message';
-            toast.appendChild(span);
-            
-            document.body.appendChild(toast);
-            
-            // Add toast styles if not already in stylesheet
-            if (!document.querySelector('style#toast-style')) {
-                const style = document.createElement('style');
-                style.id = 'toast-style';
-                style.textContent = `
-                    .toast {
-                        position: fixed;
-                        bottom: 30px;
-                        right: 30px;
-                        background-color: var(--success);
-                        color: white;
-                        padding: 15px 25px;
-                        border-radius: 8px;
-                        display: flex;
-                        align-items: center;
-                        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-                        z-index: 1000;
-                        transform: translateY(100px);
-                        opacity: 0;
-                        transition: all 0.3s ease;
-                    }
-                    .toast.show {
-                        transform: translateY(0);
-                        opacity: 1;
-                    }
-                    .toast i {
-                        margin-right: 10px;
-                        font-size: 18px;
-                    }
-                `;
-                document.head.appendChild(style);
-            }
-        }
-        
-        // Update toast message
-        const messageElement = document.getElementById('toast-message');
-        if (messageElement) {
-            messageElement.textContent = message;
-        } else {
-            console.error("Toast message element not found"); // Debug logging
-        }
-        
-        // Show toast
-        toast.classList.add('show');
-        
-        // Hide toast after 3 seconds
-        setTimeout(() => {
-            toast.classList.remove('show');
-        }, 3000);
-    }
-    
-    // Function to update cart count in navbar
-    function updateNavCartCount() {
-        const navCartCount = document.getElementById('nav-cart-count');
-        if (navCartCount) {
-            const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
-            const totalItems = cartItems.reduce((total, item) => total + item.quantity, 0);
-            navCartCount.textContent = totalItems > 0 ? `(${totalItems})` : '(0)';
-        }
-    }
-    
-    // Function to update cart display based on localStorage
-    function updateCartDisplay() {
-        const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
-        const emptyCartElement = document.getElementById('cart-empty');
-        const cartItemsElement = document.getElementById('cart-items');
-        const cartSummaryElement = document.getElementById('cart-summary');
-        
-        if (!cartItemsElement) return; // Exit if not on cart page
-        
-        if (cartItems.length === 0) {
-            // Show empty cart message
-            emptyCartElement.style.display = 'block';
-            cartItemsElement.innerHTML = '';
-            cartSummaryElement.style.display = 'none';
-        } else {
-            // Hide empty cart message and show items
-            emptyCartElement.style.display = 'none';
-            cartSummaryElement.style.display = 'block';
-            
-            // Clear and rebuild cart items
-            cartItemsElement.innerHTML = '';
+            const orderItemsContainer = document.querySelector('.order-items');
+            const subtotalElement = document.getElementById('subtotal') || document.querySelector('.summary-item:nth-child(1) span:last-child');
+            const taxElement = document.querySelector('.summary-item:nth-child(3) span:last-child');
+            const totalElement = document.querySelector('.summary-total span:last-child');
             
             // Calculate totals
             let subtotal = 0;
+            const deliveryFee = 30; // Fixed delivery fee
+            const taxRate = 0.05; // 5% tax
             
-            cartItems.forEach((item, index) => {
-                const itemTotal = item.price * item.quantity;
-                subtotal += itemTotal;
+            // Clear existing items
+            if (orderItemsContainer) {
+                orderItemsContainer.innerHTML = '';
                 
-                const cartItemElement = document.createElement('div');
-                cartItemElement.className = 'cart-item';
-                cartItemElement.innerHTML = `
-                    <img src="${item.image}" alt="${item.name}">
-                    <div class="cart-item-info">
-                        <h3>${item.name}</h3>
-                        <p>${item.description}</p>
-                    </div>
-                    <div class="cart-item-price">Rs${itemTotal.toFixed(2)}</div>
-                    <div class="cart-item-quantity">
-                        <button class="quantity-btn" onclick="updateQuantity(${index}, -1)"><i class="fas fa-minus"></i></button>
-                        <span class="quantity-value">${item.quantity}</span>
-                        <button class="quantity-btn" onclick="updateQuantity(${index}, 1)"><i class="fas fa-plus"></i></button>
-                        <button class="cart-item-remove" onclick="removeFromCart(${index})"><i class="fas fa-trash"></i></button>
-                    </div>
-                `;
-                
-                cartItemsElement.appendChild(cartItemElement);
-            });
-            
-            // Update summary totals
-            const tax = subtotal * 0.05; // 5% tax
-            const total = subtotal + tax + 30; // 30 is delivery fee
-            
-            document.getElementById('subtotal').textContent = `Rs${subtotal.toFixed(2)}`;
-            document.getElementById('tax').textContent = `Rs${tax.toFixed(2)}`;
-            document.getElementById('total').textContent = `Rs${total.toFixed(2)}`;
-        }
-    }
-    
-    // Function to update item quantity
-    function updateQuantity(index, change) {
-        const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
-        
-        if (cartItems[index]) {
-            cartItems[index].quantity += change;
-            
-            // Remove item if quantity is 0 or less
-            if (cartItems[index].quantity <= 0) {
-                cartItems.splice(index, 1);
-                showToast('Item removed from cart');
-            } else {
-                showToast('Cart updated');
+                // Add each item to the order summary
+                cartItems.forEach((item) => {
+                    const itemTotal = item.price * item.quantity;
+                    subtotal += itemTotal;
+                    
+                    const itemElement = document.createElement('div');
+                    itemElement.className = 'order-item';
+                    itemElement.innerHTML = `
+                        <div class="item-name">
+                            <span>${item.quantity}</span>
+                            ${item.name}
+                        </div>
+                        <div class="item-price">Rs${itemTotal.toFixed(2)}</div>
+                    `;
+                    orderItemsContainer.appendChild(itemElement);
+                });
             }
             
-            localStorage.setItem('cartItems', JSON.stringify(cartItems));
-            updateCartDisplay();
-            updateNavCartCount();
+            // Calculate tax and total
+            const tax = subtotal * taxRate;
+            const total = subtotal + deliveryFee + tax;
+            
+            // Update the summary
+            if (subtotalElement) subtotalElement.textContent = `Rs${subtotal.toFixed(2)}`;
+            if (taxElement) taxElement.textContent = `Rs${tax.toFixed(2)}`;
+            if (document.querySelector('.summary-item:nth-child(2) span:last-child')) {
+                document.querySelector('.summary-item:nth-child(2) span:last-child').textContent = `Rs${deliveryFee.toFixed(2)}`;
+            }
+            if (totalElement) totalElement.textContent = `Rs${total.toFixed(2)}`;
+            
+            // Handle place order button
+            const placeOrderBtn = document.getElementById('place-order-btn');
+            if (placeOrderBtn) {
+                placeOrderBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Validate form
+                    const form = document.getElementById('order-form');
+                    if (form && !form.checkValidity()) {
+                        form.reportValidity();
+                        return;
+                    }
+                    
+                    // Show order tracking section
+                    const orderTracking = document.getElementById('order-tracking');
+                    if (orderTracking) {
+                        orderTracking.style.display = 'block';
+                        if (document.getElementById('driver-info')) {
+                            document.getElementById('driver-info').style.display = 'flex';
+                        }
+                        
+                        // Scroll to tracking section
+                        orderTracking.scrollIntoView({ behavior: 'smooth' });
+                    }
+                    
+                    // Clear cart after order is placed
+                    localStorage.removeItem('cartItems');
+                    
+                    // Update cart count in nav
+                    updateNavCartCount();
+                });
+            }
+            
+            // Handle delivery time selection
+            const deliveryTimeSelect = document.getElementById('delivery-time');
+            const scheduledTimeContainer = document.getElementById('scheduled-time-container');
+            
+            if (deliveryTimeSelect && scheduledTimeContainer) {
+                deliveryTimeSelect.addEventListener('change', function() {
+                    if (this.value === 'schedule') {
+                        scheduledTimeContainer.style.display = 'block';
+                    } else {
+                        scheduledTimeContainer.style.display = 'none';
+                    }
+                });
+            }
         }
-    }
-    
-    // Function to remove item from cart
-    function removeFromCart(index) {
-        const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
         
-        if (cartItems[index]) {
-            cartItems.splice(index, 1);
-            localStorage.setItem('cartItems', JSON.stringify(cartItems));
-            showToast('Item removed from cart');
-            updateCartDisplay();
-            updateNavCartCount();
+        // Make sure the function is called when the page is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            if (document.querySelector('.order-summary')) {
+                initializeCheckoutPage();
+            }
+        });
+        
+        // Rest of your existing functions remain the same...
+        // (filterMenuItems, showToast, updateNavCartCount, updateCartDisplay, updateQuantity, removeFromCart)
+        // These functions don't need any changes
+        
+        // Function to filter menu items by category
+        function filterMenuItems(category) {
+            const menuItems = document.querySelectorAll('.menu-item');
+            
+            menuItems.forEach(item => {
+                const itemCategory = item.querySelector('.category').innerText;
+                
+                if (category === 'All' || itemCategory === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
         }
-    }</script>
+        
+        // Function to show toast notification
+        function showToast(message) {
+            // Create toast if it doesn't exist
+            let toast = document.getElementById('toast');
+            
+            if (!toast) {
+                toast = document.createElement('div');
+                toast.id = 'toast';
+                toast.className = 'toast';
+                
+                const icon = document.createElement('i');
+                icon.className = 'fas fa-check-circle';
+                toast.appendChild(icon);
+                
+                const span = document.createElement('span');
+                span.id = 'toast-message';
+                toast.appendChild(span);
+                
+                document.body.appendChild(toast);
+            }
+            
+            // Update toast message
+            const messageElement = document.getElementById('toast-message');
+            if (messageElement) {
+                messageElement.textContent = message;
+            }
+            
+            // Show toast
+            toast.classList.add('show');
+            
+            // Hide toast after 3 seconds
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+        
+        // Function to update cart count in navbar
+        function updateNavCartCount() {
+            const navCartCount = document.getElementById('nav-cart-count');
+            if (navCartCount) {
+                const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+                const totalItems = cartItems.reduce((total, item) => total + item.quantity, 0);
+                navCartCount.textContent = totalItems > 0 ? `(${totalItems})` : '(0)';
+            }
+        }
+        
+        // Function to update cart display based on localStorage
+        function updateCartDisplay() {
+            const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+            const emptyCartElement = document.getElementById('cart-empty');
+            const cartItemsElement = document.getElementById('cart-items');
+            const cartSummaryElement = document.getElementById('cart-summary');
+            
+            if (!cartItemsElement) return; // Exit if not on cart page
+            
+            if (cartItems.length === 0) {
+                // Show empty cart message
+                emptyCartElement.style.display = 'block';
+                cartItemsElement.innerHTML = '';
+                cartSummaryElement.style.display = 'none';
+            } else {
+                // Hide empty cart message and show items
+                emptyCartElement.style.display = 'none';
+                cartSummaryElement.style.display = 'block';
+                
+                // Clear and rebuild cart items
+                cartItemsElement.innerHTML = '';
+                
+                // Calculate totals
+                let subtotal = 0;
+                
+                cartItems.forEach((item, index) => {
+                    const itemTotal = item.price * item.quantity;
+                    subtotal += itemTotal;
+                    
+                    const cartItemElement = document.createElement('div');
+                    cartItemElement.className = 'cart-item';
+                    cartItemElement.innerHTML = `
+                        <img src="${item.image}" alt="${item.name}">
+                        <div class="cart-item-info">
+                            <h3>${item.name}</h3>
+                            <p>${item.description}</p>
+                        </div>
+                        <div class="cart-item-price">Rs${itemTotal.toFixed(2)}</div>
+                        <div class="cart-item-quantity">
+                            <button class="quantity-btn" onclick="updateQuantity(${index}, -1)"><i class="fas fa-minus"></i></button>
+                            <span class="quantity-value">${item.quantity}</span>
+                            <button class="quantity-btn" onclick="updateQuantity(${index}, 1)"><i class="fas fa-plus"></i></button>
+                            <button class="cart-item-remove" onclick="removeFromCart(${index})"><i class="fas fa-trash"></i></button>
+                        </div>
+                    `;
+                    
+                    cartItemsElement.appendChild(cartItemElement);
+                });
+                
+                // Update summary totals
+                const tax = subtotal * 0.05; // 5% tax
+                const total = subtotal + tax + 30; // 30 is delivery fee
+                
+                document.getElementById('subtotal').textContent = `Rs${subtotal.toFixed(2)}`;
+                document.getElementById('tax').textContent = `Rs${tax.toFixed(2)}`;
+                document.getElementById('total').textContent = `Rs${total.toFixed(2)}`;
+            }
+        }
+        
+        // Function to update item quantity
+        function updateQuantity(index, change) {
+            const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+            
+            if (cartItems[index]) {
+                cartItems[index].quantity += change;
+                
+                // Remove item if quantity is 0 or less
+                if (cartItems[index].quantity <= 0) {
+                    cartItems.splice(index, 1);
+                    showToast('Item removed from cart');
+                } else {
+                    showToast('Cart updated');
+                }
+                
+                localStorage.setItem('cartItems', JSON.stringify(cartItems));
+                updateCartDisplay();
+                updateNavCartCount();
+            }
+        }
+        
+        // Function to remove item from cart
+        function removeFromCart(index) {
+            const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+            
+            if (cartItems[index]) {
+                cartItems.splice(index, 1);
+                localStorage.setItem('cartItems', JSON.stringify(cartItems));
+                showToast('Item removed from cart');
+                updateCartDisplay();
+                updateNavCartCount();
+            }
+        }</script>
+
 </body>
 </html>
